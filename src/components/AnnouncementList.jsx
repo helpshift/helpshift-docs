@@ -7,6 +7,13 @@ import Announcement from "./Announcement";
 
 const announcements = [
   {
+    date: "<TODO: Add date when finalized>",
+    title: "SDK X Unity 10.6.0 released",
+    info: `SDK X Unity 10.6.0 is now released! Upgrade to get the latest features`,
+    link: "/sdkx-unity",
+    linkTitle: "SDK X Unity 10.6.0",
+  },
+  {
     date: "23 Nov 2026",
     title: "SDK X Android 10.6.0 released",
     info: `SDK X Android 10.6.0 is now released! Upgrade to get the latest features`,
